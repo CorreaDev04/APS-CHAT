@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.log
+chat_log.txt
+.venv/
+venv/
+.env
